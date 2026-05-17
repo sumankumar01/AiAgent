@@ -1,0 +1,8 @@
+crewai==1.16.2
+streamlit==1.45.1
+openai==1.82.0
+litellm==1.68.8
+pydantic==2.11.5
+pydantic_core==2.33.2
+python-dotenv==1.1.0
+pandas==2.2.3
